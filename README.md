@@ -80,7 +80,7 @@ Projeto voltado ao desenvolvimento de soluções em banco de dados utilizando Or
 ## 🌐 Contato
 
 * 📧 Email: kauacastanho@outlook.com
-* 💼 LinkedIn: https://linkedin.com/in/kauacastanho
+* 💼 LinkedIn: [https://linkedin.com/in/kauacastanho](https://br.linkedin.com/in/kau%C3%A3-castanho-3620ba275)
 * 🌎 Portfólio: https://seusite.com
 
 ---
